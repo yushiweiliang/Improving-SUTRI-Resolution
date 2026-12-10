@@ -163,21 +163,6 @@ python Draw.py          # multi-panel comparison figures from Draw_data/*.npy
 | `Simulation/power.png` | Radial power spectra, original vs. restored |
 | `Simulation/train_patch_figs/train_two_by_three.png` | Patch-level simulation comparison |
 
-## Citation
-
-If you use this code, please cite the accompanying paper (A&A, in preparation):
-
-```bibtex
-@article{sutri_resolution,
-  title   = {Enhancing the resolution of SUTRI 46.5 nm full-disk images with a
-             cross-band PSF prior and physics-constrained deconvolution},
-  author  = {<authors>},
-  journal = {Astronomy \& Astrophysics},
-  year    = {2026},
-  note    = {in preparation}
-}
-```
-
 ## Contact
 
 Issues and questions: please open an issue in this repository.
