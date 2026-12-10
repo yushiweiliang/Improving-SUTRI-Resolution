@@ -57,8 +57,8 @@ All experiments use 3-channel FITS cubes stored as `data[0]`, `data[1]`, `data[2
 
 | index | content | usage |
 |---|---|---|
-| `data[0]` | AIA 17.1 nm | input, multiplied by 100 |
-| `data[1]` | AIA 30.4 nm | input |
+| `data[0]` | AIA 30.4 nm | input |
+| `data[1]` | AIA 17.1 nm | input |
 | `data[2]` | SUTRI 46.5 nm | label (CBMap) / target (PACT) |
 
 Each cube is a full-disk image (~48 MB per file).
